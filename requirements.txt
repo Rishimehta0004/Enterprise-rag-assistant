@@ -1,0 +1,13 @@
+```text
+langchain
+langchain-community
+langchain-text-splitters
+pandas
+openpyxl
+pypdf
+sentence-transformers
+faiss-cpu
+rank-bm25
+google-genai
+numpy
+```
